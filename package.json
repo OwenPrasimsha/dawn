@@ -1,0 +1,24 @@
+{
+  "name": "dawn",
+  "version": "1.0.0",
+  "description": "[![Build status](https://github.com/shopify/dawn/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Shopify/dawn/actions/workflows/ci.yml?query=branch%3Amain)\r [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?color=informational)](/.github/CONTRIBUTING.md)",
+  "main": "index.js",
+  "scripts": {
+    "tailwind": "tailwindcss -i ./frontend/tailwind.css -o ./assets/tailwind.css --watch",
+    "vite": "vite build --watch",
+    "shopify": "shopify theme dev",
+    "dev": "concurrently \"npm run vite\" \"npm run tailwind\" \"npm run shopify\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.17",
+    "alpinejs": "^3.15.2",
+    "concurrently": "^9.2.1",
+    "sass": "^1.95.0",
+    "swiper": "^12.0.3",
+    "tailwindcss": "^4.1.17",
+    "vite": "^7.2.7"
+  }
+}
